@@ -23,4 +23,4 @@ Project maintainers regularly monitoring issues and will try to fix open bugs qu
 
 ## Contribute code
 
-We'd love to have your help contributing code and features to Site Kit! See the [Contributing Code guidelines](https://github.com/google/site-kit-wp/wiki/Contribute-code) for details on the process you can use to contribute code.
+We'd love to have your help contributing code and features to Site Kit! See the [Engineering guidelines](https://github.com/google/site-kit-wp/wiki/Contribute-code) for details on the process you can use to contribute code.
