@@ -9,7 +9,7 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 ## Changelog
 Release changelogs are created by an automation script that accumulates changelog messages from issues associated with a given milestone.
 
-### Writing Changelog Messages
+### Changelog messages
 * Changelog messages are added in the PR-related issue within its reserved section pre-populated from the issue template. `Engineer`
 * Changelog message starts with a verb in its infinitive form (e.g. “Fix bug xyz”), preferably with one of the following words: `Engineer`
     * Add (for features)
@@ -24,7 +24,7 @@ Release changelogs are created by an automation script that accumulates changelo
     * N/A (skip changelog message)
 
 
-### Changelog Format
+### Changelog format
 * The changelog messages are categories as follows:
 *   Added
 *   Enhanced
