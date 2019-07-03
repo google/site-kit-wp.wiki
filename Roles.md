@@ -1,22 +1,22 @@
 ## Maintainers (leads)
 
 The project is led by a core leadership which consists of:
-*   @marrrmarrr `Product Manager`
-*   @ThierryA `Program Manager` `Lead Engineer`
-*   @felixarntz `Lead Engineer`
+*   [@marrrmarrr](https://github.com/marrrmarrr) `Product Manager`
+*   [@ThierryA](https://github.com/ThierryA) `Program Manager` `Lead Engineer`
+*   [@felixarntz](https://github.com/felixarntz) `Lead Engineer`
 
 Admins are final decision makers and all have merge access.
 
 ## Contributors
 Project contributors have write access and work closely with projects leads. Active contributors consists of:
-*   @bjackson27 `Project Manager`
-*   @lilybonney `Project Manager`
-*   @jamesozzie `Support Specialist`
-*   @lucymtc `Engineer`
-*   @adamsilverstein `Engineer`
-*   @aaemnnosttv `Engineer`
-*   @ivankristianto `Engineer`
-*   @bengreeley `Engineer`
+*   [@bjackson27](https://github.com/bjackson27) `Project Manager`
+*   [@lilybonney](https://github.com/lilybonney) `Project Manager`
+*   [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
+*   [@lucymtc](https://github.com/lucymtc) `Engineer`
+*   [@adamsilverstein](https://github.com/adamsilverstein) `Engineer`
+*   [@aaemnnosttv](https://github.com/aaemnnosttv) `Engineer`
+*   [@ivankristianto](https://github.com/ivankristianto) `Engineer`
+*   [@bengreeley](https://github.com/bengreeley) `Engineer`
 
 
 ## Guest Contributors
