@@ -26,7 +26,7 @@
 *   Submit a pull request to the `develop` branch
 
 
-## Branching Strategy
+## Branching strategy
 
 The branching strategy follows the [GitFlow schema](https://datasift.github.io/gitflow/IntroducingGitFlow.html), make sure to familiarize yourself with it.
 
@@ -43,12 +43,12 @@ All branches are created of the `develop` branch and named with `{type}`/`{issue
 
 All submissions, including submissions by project members, require review. We use GitHub pull requests for this purpose. Consult GitHub Help for more information on using pull requests.
 
-## Changelog Messages
+## Changelog messages
 
 Changelog message are written as part of the “[Life of an issue](https://github.com/google/site-kit-wp/wiki/Project-Management#life-of-an-issue)” cycle and should comply to [changelog messages guidelines](https://github.com/google/site-kit-wp/wiki/Releases#writing-changelog-messages).
 
 
-## Contributor License Agreement
+## License agreement
 
 Contributions to this project must be accompanied by a Contributor License Agreement. You (or your employer) retain the copyright to your contribution; this simply gives us permission to use and redistribute your contributions as part of the project. Head over to https://cla.developers.google.com/ to see your current agreements on file or to sign a new one.
 
