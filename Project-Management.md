@@ -1,9 +1,9 @@
-## Project Boards
+## Project boards
 
 In addition to [Milestones](https://github.com/google/site-kit-wp/milestones) which are used to manage releases, a project boards are used to manage issues status.
 
 
-### Definition Project Board
+### Definition project board
 
 The [Definition](https://github.com/google/site-kit-wp/projects/2) project board covers the pipeline which issues go through in preparation for engineering. The board contains the following columns:
 
@@ -16,7 +16,7 @@ The [Definition](https://github.com/google/site-kit-wp/projects/2) project board
 *   Estimate
 
 
-### Engineering Project Board
+### Engineering project board
 
 The [Engineering](https://github.com/google/site-kit-wp/projects/1) project board covers the engineering pipeline which issues go through for implementation to be completed. The board contains the following columns:
 
