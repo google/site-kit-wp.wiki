@@ -17,6 +17,7 @@ Project contributors have write access and work closely with projects leads. Act
 *   [@aaemnnosttv](https://github.com/aaemnnosttv) `Engineer`
 *   [@ivankristianto](https://github.com/ivankristianto) `Engineer`
 *   [@bengreeley](https://github.com/bengreeley) `Engineer`
+*   [@circlecube](https://github.com/circlecube) `Engineer`
 
 
 ## Guest Contributors
