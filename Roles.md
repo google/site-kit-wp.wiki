@@ -10,6 +10,7 @@ Admins are final decision makers and all have merge access.
 ## Contributors
 Project contributors have write access and work closely with projects leads. Active contributors consists of:
 *   @bjackson27 `Project Manager`
+*   @lilybonney `Project Manager`
 *   @jamesozzie `Support Specialist`
 *   @lucymtc `Engineer`
 *   @adamsilverstein `Engineer`
