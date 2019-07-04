@@ -33,7 +33,7 @@ Project contributors have write access and work closely with projects leads. Act
 
 ### Guest contributors
 
-Project guest contributors consists of anyone contributing to the project, whether it is by reporting any issue or submitting a Pull Request.
+Project guest contributors consists of anyone contributing to the project, whether it is by reporting any issue or submitting a code contribution.
 
 
 ## Job families
