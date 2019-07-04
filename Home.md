@@ -1,4 +1,4 @@
-First, thank you for taking the time to contribute!
+Welcome to Site Kit contributor handbook, thank you for taking the time to contribute!
 
 We hope you'll become an ongoing participant in our open source community but we also welcome one-off contributions for the issues you're particularly passionate about.
 
