@@ -16,7 +16,7 @@ Admins are final decision makers and all have merge access.
 
 ### Contributors
 
-Project contributors have write access and work closely with projects leads. Active contributors consists of:
+Project contributors have write access and work closely with projects leads. Active contributors consist of:
 
 
 
@@ -33,12 +33,12 @@ Project contributors have write access and work closely with projects leads. Act
 
 ### Guest contributors
 
-Project guest contributors consists of anyone contributing to the project, whether it is by reporting any issue or submitting a code contribution.
+Project guest contributors consist of anyone contributing to the project, whether by reporting an issue or submitting a code contribution.
 
 
 ## Job families
 
-The project leadership team and contributors is made up of many people and include the following job families:
+The project leadership team (and contributors) is made up of many people and includes the following job families:
 
 
 
@@ -50,4 +50,4 @@ The project leadership team and contributors is made up of many people and inclu
 *   UX
 *   Support Specialist
 
-The job families above have clear responsibilities and tasks are often labelled with the appropriate job family throughout the contributor handbook.
+The job families above have clear responsibilities, and tasks are often labelled with the appropriate job family throughout the contributor handbook.
