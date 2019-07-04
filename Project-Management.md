@@ -44,7 +44,7 @@ Issues are assigned with different labels:
 
 ## Life of an Issue
 
-**Important:** tasks status are entirely tacked on the GitHub issues, Therefore all PRs should be associated to an issue and not be assigned with labels, project or milestones.
+**Important:** tasks status are entirely tacked with GitHub issues, therefore all PRs should be associated to an issue and not be assigned with labels, project or milestones.
 
 ### Triage
 
