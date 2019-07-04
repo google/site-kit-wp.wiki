@@ -20,7 +20,7 @@
 *   Write your code adhering to the guidelines below:
     *   Backward-compatible with WordPress 4.7 and PHP 5.4
     *   Adhere to project code standards (WPCS, Eslint etc.)
-    *   Apply DRY principals
+    *   Apply DRY principal
     *   Add tests
     *   Easily understandable by other developers, readability is more important than cleverness or brevity
 *   Submit a pull request to the `develop` branch
