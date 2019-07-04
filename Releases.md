@@ -26,8 +26,8 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 * Generate changelog via automation script. `Lead Engineer`
 * Tag release on Google GitHub repository and include the changelog in the description. `Lead Engineer`
 * Push release ZIP file to Site Kit updater REST endpoint. `Lead Engineer`
-* Move all open issues remaining the release milestone to the next release milesone. `Lead Engineer`
-* Close release milestone. `Lead Engineer`
+* Move all open issues remaining in the release milestone to the next release milestone. `Lead Engineer`
+* Close the release milestone. `Lead Engineer`
 
 ## Changelog
 
