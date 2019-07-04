@@ -5,11 +5,8 @@ We hope you'll become an ongoing participant in our open source community but we
 **How would you like to help?**
 
 * [Report a bug](#report-a-bug)
-
 * [Make a suggestion](#make-a-suggestion)
-
 * [Contribute code](#contribute-code)
-
 
 ## Report a bug
 
@@ -17,11 +14,9 @@ We hope you'll become an ongoing participant in our open source community but we
 
 Project maintainers are regularly monitoring issues and aim to fix open bugs quickly.
 
-
 ## Make a suggestion
 
 [File a "feature request" issue](https://github.com/google/site-kit-wp/issues/new?template=feature_request.md) if you have a suggestion for a way to improve Site Kit, or a request for a new feature.
-
 
 ## Contribute code
 
