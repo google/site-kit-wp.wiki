@@ -11,7 +11,7 @@ We hope you'll become an ongoing participant in our open source community but we
 
 ## Report a bug
 
-[File an issue](https://github.com/google/site-kit-wp/issues/new?template=bug_report.md) if you find a bug in Site Kit. Provide details for each section predefine in the issue template is much appreciated!
+[File an issue](https://github.com/google/site-kit-wp/issues/new?template=bug_report.md) if you find a bug in Site Kit. Providing details for each section predefine in the issue template is much appreciated!
 
 Project maintainers regularly monitoring issues and will try to fix open bugs quickly.
 
