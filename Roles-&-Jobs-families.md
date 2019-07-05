@@ -14,9 +14,9 @@ The project is led by a core leadership which consists of:
 Admins are final decision makers and all have merge access.
 
 
-### Contributors
+### Moderators
 
-Project contributors have write access and work closely with projects leads. Active contributors consist of:
+Project Moderators have write access and work closely with projects leads. Active moderators consist of:
 
 
 
