@@ -78,8 +78,8 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 `Project Manager`
 1.  The issue is assigned (or may be self-assigned) to an engineer.  
 `Project Manager` `Engineer`
-1.  The issue is moved to the “Development” column when development starts. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Branching-Strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue. 
-**IMPORTANT:** do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged.  
+1.  The issue is moved to the “Development” column when development starts. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Branching-Strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue.  
+**IMPORTANT:** Do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged.  
 `Engineer`
 1.  The “[Changelog Message](https://github.com/google/site-kit-wp/wiki/Releases#changelog)” is added to the issue description and the issue is moved to the “Code Review” column once development is completed. All comments from the reviewer should be added to the PR.  
 `Engineer`
