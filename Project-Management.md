@@ -51,7 +51,7 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 1.  An issue is created.
 1.  The issue “Type” label is assigned. `Support Specialist`
 
-To view all issues which have not yet been assigned to a board, use [this filter](is:open is:issue -project:google/site-kit-wp/2 -project:google/site-kit-wp/1 ).
+To view all issues which have not yet been assigned to a board, use [this filter](https://github.com/google/site-kit-wp/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+-project%3Agoogle%2Fsite-kit-wp%2F2+-project%3Agoogle%2Fsite-kit-wp%2F1+).
 
 
 ### Definition
