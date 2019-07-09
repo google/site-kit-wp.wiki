@@ -12,6 +12,7 @@ The [Definition](https://github.com/google/site-kit-wp/projects/2) project board
 *   Implementation Brief
 *   Implementation Brief Review
 *   Estimate
+*   Revisit Later
 
 
 ### Engineering project board
