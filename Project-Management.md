@@ -51,12 +51,14 @@ To view all issues which have not yet been assigned to a board, use [this filter
 
 ### Definition
 
-1. An issue requiring engineering is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). `Product Manager` `Program Manager`
-1. The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. `Product Manager` `Program Manager`
-1. “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. `Product Manager` `Lead Engineer`
-1. “Implementation Brief” is added to the issue description, and the issue is moved to the “Implementation Brief Review” column. `Engineer`
-1. The “Implementation Design” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Design” column if changes in the “Implementation Design” description are requested. `Lead Engineer`
-1. The issue is estimated using T-Shirt sizing and moved to the [Engineering](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). `Project Manager` `Engineer`
+| <br>Step | <br>Task | <img src="https://github.com/unicorn.png" width="320" height="0"> Role |
+| :--- | :--- | :--- |
+| 1 | An issue requiring engineering is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` <br> `Program Manager` |
+| 2 | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager` |
+| 3 | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer` |
+| 4 | “Implementation Brief” is added to the issue description, and the issue is moved to the “Implementation Brief Review” column. | `Engineer` |
+| 5 | The “Implementation Design” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Design” column if changes in the “Implementation Design” description are requested. | `Lead Engineer` |
+| 6 | The issue is estimated using T-Shirt sizing and moved to the [Engineering](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Project Manager` `Engineer` |
 
 ### Engineering
 
