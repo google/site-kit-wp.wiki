@@ -2,7 +2,8 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 
 ### Preparing a release
 
-| <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
+| <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
+| :--- | :--- | :--- |
 | 1. | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>`package.json`  version string</li><li>`Composer.json` version string</li><li>Readme.txt` header</li></ul> | `Engineer` |
 | 2. | Run `composer update && npm install` to update composer and npm lock files. | `Engineer` |
 | 3. | Commit and open a PR against the `develop` branch. | `Engineer` |
@@ -11,6 +12,7 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 ### Packaging a release
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
+| :--- | :--- | :--- |
 | 1. | Run the following commands: <ul><li>`git checkout master && git pull origin master`</li><li>`npm run build`</li><li>`npm run release-zip`</li></ul> | `Engineer` |
 | 2. | The command above will create a release package as a zip file inside the plugin folder. | `Engineer` |
 | 3. | Ensure that the zip file is not broken by extracting it and double checking for all the plugin files. | `Engineer` |
@@ -19,7 +21,8 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 
 ### Pushing a release
 
-| <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
+| <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
+| :--- | :--- | :--- |
 | 1. | Generate changelog via automation scrip | `Lead Engineer` |
 | 2. | Tag release on Google GitHub repository and include the changelog in the description. | `Lead Engineer` |
 | 3. | Push release ZIP file to Site Kit updater REST endpoint. | `Lead Engineer` |
