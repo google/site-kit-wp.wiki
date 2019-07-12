@@ -6,7 +6,7 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 | :--- | :--- | :--- |
 | 1 | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>`package.json`  version string</li><li>`Composer.json` version string</li><li>Readme.txt` header</li></ul> | `Engineer` |
 | 2 | Run `composer update && npm install` to update composer and npm lock files. | `Engineer` |
-| 3 | Commit and open a PR against the `develop` branch. | `Engineer` |
+| 3 | Commit and open a PR against the `develop` branch. | `Engineer` `Lead Engineer` |
 | 4 | Merge `develop` into `master` branch. | `Engineer` |
 
 ### Packaging a release
