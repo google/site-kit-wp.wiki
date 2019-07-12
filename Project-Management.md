@@ -51,9 +51,9 @@ To view all issues which have not yet been assigned to a board, use [this filter
 
 ### Definition
 
-| <br>Step | <br>Task | <img src="https://github.com/unicorn.png" width="320" height="0"> Role |
+| Step | Task | Role |
 | :--- | :--- | :--- |
-| 1 | An issue requiring engineering is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` <br> `Program Manager` |
+| 1 | An issue requiring engineering is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> `Program Manager` |
 | 2 | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager` |
 | 3 | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer` |
 | 4 | “Implementation Brief” is added to the issue description, and the issue is moved to the “Implementation Brief Review” column. | `Engineer` |
