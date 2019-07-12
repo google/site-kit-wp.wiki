@@ -2,32 +2,32 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 
 ### Preparing a release
 
-1. Bump plugin version across plugin files: `Engineer`
-    * `google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant
-    * `package.json`  version string
-    * `Composer.json` version string
-    * `Readme.txt` header
-1. Run `composer update && npm install` to update composer and npm lock files.
-1. Commit and open a PR against the `develop` branch. `Engineer`
-1. Merge `develop` into `master` branch. `Engineer`
+| Step | Task | Role |
+| :--- | :--- | :--- |
+| 1 | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>`package.json`  version string</li><li>`Composer.json` version string</li><li>Readme.txt` header</li></ul> | `Engineer` |
+| 2 | Run `composer update && npm install` to update composer and npm lock files. | `Engineer` |
+| 3 | Commit and open a PR against the `develop` branch. | `Engineer` |
+| 4 | Merge `develop` into `master` branch. | `Engineer` |
 
 ### Packaging a release
 
-1. Run the following commands: `Engineer`
-    1. `git checkout master && git pull origin master`
-    1. `npm run build`
-    1. `npm run release-zip`.
-1. The command above will create a release package as a zip file inside the plugin folder. `Engineer`
-1. Ensure that the zip file is not broken by extracting it and double checking for all the plugin files. `Engineer`
-1. Smoke test the release on any live site, and run through plugin setup and a few common tasks in the UI to ensure functionality. `Engineer`
+| Step | Task | Role |
+| :--- | :--- | :--- |
+| 1 | Run the following commands: <ul><li>`git checkout master && git pull origin master`</li><li>`npm run build`</li><li>`npm run release-zip`</li></ul> | `Engineer` |
+| 2 | The command above will create a release package as a zip file inside the plugin folder. | `Engineer` |
+| 3 | Ensure that the zip file is not broken by extracting it and double checking for all the plugin files. | `Engineer` |
+| 4 | Smoke test the release on any live site, and run through plugin setup and a few common tasks in the UI to ensure functionality. | `Engineer` |
+
 
 ### Pushing a release
 
-* Generate changelog via automation script. `Lead Engineer`
-* Tag release on Google GitHub repository and include the changelog in the description. `Lead Engineer`
-* Push release ZIP file to Site Kit updater REST endpoint. `Lead Engineer`
-* Move all open issues remaining in the release milestone to the next release milestone. `Lead Engineer`
-* Close the release milestone. `Lead Engineer`
+| Step | Task | Role |
+| :--- | :--- | :--- |
+| 1 | Generate changelog via automation scrip | `Lead Engineer` |
+| 2 | Tag release on Google GitHub repository and include the changelog in the description. | `Lead Engineer` |
+| 3 | Push release ZIP file to Site Kit updater REST endpoint. | `Lead Engineer` |
+| 4 | Move all open issues remaining in the release milestone to the next release milestone. | `Lead Engineer` |
+| 5 | Close the release milestone. | `Lead Engineer` |
 
 ## Changelog
 
@@ -35,8 +35,8 @@ Release changelogs are created by an automation script that accumulates changelo
 
 ### Changelog messages
 
-* Changelog messages are added in the PR-related issue, within its reserved section, which is pre-populated from the issue template. `Engineer`
-* Changelog messages start with a verb in its imperative form (e.g. “Fix bug xyz”), preferably one of the following words: `Engineer`
+* Changelog messages are added in the PR-related issue, within its reserved section, which is pre-populated from the issue template.
+* Changelog messages start with a verb in its imperative form (e.g. “Fix bug xyz”), preferably one of the following words:
     * Add (for features)
     * Introduce (for features)
     * Enhance (for enhancements)
@@ -58,4 +58,4 @@ Release changelogs are created by an automation script that accumulates changelo
 * Changelog messages are automatically assigned to one of the defined categories based on the first word the message starts with. Default: “Changed”.
 * Changelogs with the message “N/A” are skipped.
 
-Maintainers must ensure that changelog messages are clear and follow the formatting guidelines. `Lead Engineer`
+Maintainers must ensure that changelog messages are clear and follow the formatting guidelines.
