@@ -4,7 +4,7 @@
 
 *   Fork the repository (unless you have write access).
 *   Ensure you are in the `google-site-kit` directory and run the following commands:
-    *   `checkout develop`
+    *   `git checkout develop`
     *   `composer install`
     *   `npm install`
     *   `npm run build`
