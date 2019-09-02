@@ -27,6 +27,7 @@ Project Moderators have write access and work closely with projects leads. Activ
 *   [@aaemnnosttv](https://github.com/aaemnnosttv) `Engineer`
 *   [@brentvr](https://github.com/brentvr) `Engineer`
 *   [@circlecube](https://github.com/circlecube) `Engineer`
+*   [@tofumatt](https://github.com/tofumatt) `Engineer`
 
 
 ### Guest contributors
