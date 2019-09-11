@@ -60,9 +60,10 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | 1. | An issue requiring work is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
 | 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer`
-| 4. | “Implementation Brief” is added to the issue description, and the issue is moved to the “Implementation Brief Review” column. | `Engineer`
-| 5. | The “Implementation Design” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Design” column if changes in the “Implementation Design” description are requested. | `Lead Engineer`
-| 6. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Project Manager` `Engineer`
+| 4. | “Implementation Brief” is added to the issue description. | `Engineer`
+| 5. | The issue is estimated using T-Shirt sizing and moved to the “Implementation Brief Review” column | `Engineer`
+| 6. | The “Implementation Design” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Design” column if changes in the “Implementation Design” description are requested, in which case **the estimate label may be removed**. | `Lead Engineer`
+| 7. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Project Manager` `Engineer`
 
 ##### Execution
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
@@ -86,9 +87,8 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | :--- | :--- | :--- |
 | 1. | An issue requiring work is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
-| 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Estimate" column. | `Product Manager` `Lead Engineer`
-| 4. | The issue is assigned to a team member. | `Product Manager` `Project Manager`
-| 5. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Assignee`
+| 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief / Estimate" column. | `Product Manager` `Lead Engineer`
+| 4. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). **IMPORTANT**: tasks do not need Implementation Brief | `Task specific`
 
 ##### Execution
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
@@ -96,6 +96,7 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | 1. | An issue requiring work is added to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog) after going through the [Definition](https://github.com/google/site-kit-wp/projects/2) project board pipeline. | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Sprint” label. | `Product Manager` `Program Manager`
 | 3. | The issue is moved to the “To Do” column if it is assigned to the current sprint. | `Project Manager`
+| 4. | The issue is assigned (or may be self-assigned) | `Project Manager` `Assignee`
 | 5. | The issue is moved to the “In progress” column when work starts. | `Assignee`
 | 8. | The issue is moved to the “Approval” column the work is done. | `Assignee`
 | 9. | The issue goes through a final review and moved to the “Done” once approved or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. | `Product Manager`
