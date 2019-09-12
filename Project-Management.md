@@ -61,7 +61,7 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer`
 | 4. | “Implementation Brief” is added to the issue description. | `Engineer`
 | 5. | The issue is estimated using T-Shirt sizing and moved to the “Implementation Brief Review” column | `Engineer`
-| 6. | The “Implementation Design” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Design” column if changes in the “Implementation Design” description are requested, in which case **the estimate label may be removed**. | `Lead Engineer`
+| 6. | The “Implementation Brief” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested, in which case **the estimate label may be removed**. | `Lead Engineer`
 | 7. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Project Manager` `Engineer`
 
 ##### Execution
