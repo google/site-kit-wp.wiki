@@ -6,16 +6,18 @@ In addition to [Milestones](https://github.com/google/site-kit-wp/milestones), w
 
 The [Definition](https://github.com/google/site-kit-wp/projects/2) project board covers the pipeline which issues go through in preparation for execution. The board contains the following columns:
 
+* Revisit Later
 * Prioritization
 * Acceptance Criteria
 * Implementation Brief / Estimate
 * Implementation Brief Review
-* Revisit Later
+* Estimate
 
 ### Execution project board
 
 The [Execution](https://github.com/google/site-kit-wp/projects/1) project board covers the execution pipeline which issues go through for implementation. The board contains the following columns:
 
+* Blocked
 * Backlog
 * To Do
 * In Progress
@@ -23,7 +25,6 @@ The [Execution](https://github.com/google/site-kit-wp/projects/1) project board 
 * QA
 * Approval
 * Done
-* Blocked
 
 ## Labels
 
@@ -59,9 +60,9 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | 1. | An issue requiring work is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
 | 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer`
-| 4. | “Implementation Brief” is added to the issue description. | `Engineer`
-| 5. | The issue is estimated using T-Shirt sizing and moved to the “Implementation Brief Review” column | `Engineer`
-| 6. | The “Implementation Brief” is reviewed and the issue is moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested, in which case **the estimate label may be removed**. | `Lead Engineer`
+| 4. | “Implementation Brief” is added to the issue description, and the issue is moved to the “Implementation Brief Review” column. NB: an estimate (step 6) may be added as part of this step. | `Engineer`
+| 5. | The “Implementation Brief” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested. | `Lead Engineer`
+| 6. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Project Manager` `Engineer`
 
 ##### Execution
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
@@ -85,8 +86,8 @@ To view all issues which have not yet been assigned to a board, use [this filter
 | :--- | :--- | :--- |
 | 1. | An issue requiring work is added to the [Definition](https://github.com/google/site-kit-wp/projects/2) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
-| 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief / Estimate" column. | `Product Manager` `Lead Engineer`
-| 4. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). **IMPORTANT**: tasks do not need Implementation Brief | `Task specific`
+| 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Estimate" column. | `Product Manager` `Lead Engineer`
+| 4. | The issue is estimated using T-Shirt sizing and moved to the [Execution](https://github.com/google/site-kit-wp/projects/1) project board (automatically added to the Backlog). | `Task specific`
 
 ##### Execution
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
