@@ -22,6 +22,7 @@ Project Moderators have write access and work closely with projects leads. Activ
 
 *   [@lilybonney](https://github.com/lilybonney) `Project Manager`
 *   [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
+*   [@ernee](https://github.com/ernee) `Support Specialist`
 *   [@lucymtc](https://github.com/lucymtc) `Engineer`
 *   [@adamsilverstein](https://github.com/adamsilverstein) `Engineer`
 *   [@aaemnnosttv](https://github.com/aaemnnosttv) `Engineer`
