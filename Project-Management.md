@@ -9,7 +9,7 @@ The [Definition](https://github.com/google/site-kit-wp/projects/2) project board
 * Revisit Later
 * Prioritization
 * Acceptance Criteria
-* Implementation Brief / Estimate
+* Implementation Brief
 * Implementation Brief Review
 * Estimate
 
