@@ -5,7 +5,7 @@ Releases are managed used [GitHub Milestones](https://github.com/google/site-kit
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
 | 1. | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>Readme.txt` header</li></ul> | `Engineer` |
-| 2. | Replace all instances of `n.e.x.t` in the codebase with the new version number. | `Engineer` |
+| 2. | Replace all instances of `n.e.x.t` and `n_e_x_t` in the codebase with the new version number in the applicable format. | `Engineer` |
 | 3. | Run `composer update && npm install` to update composer and npm lock files. | `Engineer` |
 | 4. | Commit and open a PR against the `develop` branch. | `Engineer` |
 | 5. | Merge `develop` into `master` branch. | `Engineer` |
