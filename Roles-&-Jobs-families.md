@@ -5,31 +5,23 @@
 
 The project is led by a core leadership which consists of:
 
-
-
 *   [@marrrmarrr](https://github.com/marrrmarrr) `Product Manager`
 *   [@ThierryA](https://github.com/ThierryA) `Program Manager` `Lead Engineer`
 *   [@felixarntz](https://github.com/felixarntz) `Lead Engineer`
 
 Admins are final decision makers and all have merge access.
 
-
 ### Moderators
 
 Project Moderators have write access and work closely with projects leads. Active moderators consist of:
 
-
-
-*   [@lilybonney](https://github.com/lilybonney) `Project Manager`
-*   [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
-*   [@ernee](https://github.com/ernee) `Support Specialist`
-*   [@lucymtc](https://github.com/lucymtc) `Engineer`
-*   [@adamsilverstein](https://github.com/adamsilverstein) `Engineer`
-*   [@aaemnnosttv](https://github.com/aaemnnosttv) `Engineer`
-*   [@brentvr](https://github.com/brentvr) `Engineer`
-*   [@circlecube](https://github.com/circlecube) `Engineer`
-*   [@tofumatt](https://github.com/tofumatt) `Engineer`
-
+* [@eclarke1](https://github.com/lilybonney) `Project Manager`
+* [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
+* [@ernee](https://github.com/ernee) `Support Specialist`
+* [@aaemnnosttv](https://github.com/aaemnnosttv) `Lead Engineer`
+* [@adamsilverstein](https://github.com/adamsilverstein) `Engineer`
+* [@tofumatt](https://github.com/tofumatt) `Engineer`
+* [@cole10up](https://github.com/tofumatt) `QA Specialist`
 
 ### Guest contributors
 
@@ -40,14 +32,13 @@ Project guest contributors consist of anyone contributing to the project, whethe
 
 The project leadership team (and contributors) is made up of many people and includes the following job families:
 
-
-
-*   Product Manager
-*   Program Manager
-*   Project Manager
-*   Lead Engineer
-*   Engineer
-*   UX
-*   Support Specialist
+* Product Manager
+* Program Manager
+* Project Manager
+* Lead Engineer
+* Engineer
+* UX
+* QA Specialist
+* Support Specialist
 
 The job families above have clear responsibilities, and tasks are often labelled with the appropriate job family throughout the contributor handbook.
