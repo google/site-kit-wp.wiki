@@ -40,7 +40,7 @@ Arguably, each columns of the board has three (sub)status "To do", "In Progress"
 Sprints are managed using GitHub milestones.
 
 ## Managing releases
-Sprints are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#Tooling) release (refer to [releases documentation](https://github.com/google/site-kit-wp/wiki/Releases)).
+Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#Tooling) release (refer to [releases documentation](https://github.com/google/site-kit-wp/wiki/Releases)).
 
 ## Estimates
 Estimates are done using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#Tooling) agile points. As reference, we kicked start point hours allocation as below until we could move to velocity based sprint capacity
