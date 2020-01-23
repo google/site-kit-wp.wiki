@@ -1,5 +1,5 @@
 ## Tooling
-We use Zenhub to manage Site Kit project which public to anybody. To view all phases of project management, it is as simple as [installing ZenHub extension](https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud) or access the version workspaces using [ZenHub app](https://help.zenhub.com/support/solutions/articles/43000010343-accessing-zenhub-on-web-and-mobile).
+We use Zenhub to manage Site Kit project which public to anybody. To view all phases of project management, it is as simple as [installing ZenHub extension](https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud) or [using ZenHub app](https://help.zenhub.com/support/solutions/articles/43000010343-accessing-zenhub-on-web-and-mobile).
 
 ## Kanban boards
 
