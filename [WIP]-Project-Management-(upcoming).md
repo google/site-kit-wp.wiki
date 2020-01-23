@@ -14,7 +14,6 @@ The [Execution](https://github.com/google/site-kit-wp/projects/2) boards covers 
 * Acceptance Criteria
 * Implementation Brief
 * Implementation Brief Review
-* Estimate
 * Execution
 * Code Review
 * QA
@@ -75,31 +74,15 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 | 1. | An issue requiring work is added to the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
 | 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
 | 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer`
-| 4. | The issue assigned (or may be self-assigned) while the “Implementation Brief” is added to the issue description. The issue is moved to the “Implementation Brief Review” column and unassigned. NB: an estimate (step 6) may be added as part of this step. | `Engineer`
-| 5. | The issue assigned (or may be self-assigned) while the “Implementation Brief” is reviewed and the issue is moved to the “Estimate” column upon approval. The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested. In either case, the issue is unassigned. | `Lead Engineer`
-| 6. | The issue assigned (or may be self-assigned) while being estimated using points. The issue is then moved to the "Ready for Execution" column and unassigned. | `Project Manager` `Engineer`
-| 7. | Once selected for the next sprint, the issue is assigned a “[Release](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#managing-releases)”, a “[Milestone](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management-#managing-sprints) (Sprint)”  and moved to the “Execution”. | `Project Manager`
-| 8. | The issue is assigned (or may be self-assigned) to an engineer. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Engineering#branching-strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue. **IMPORTANT:** do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged. | `Engineer`
-| 9. | The “[Changelog Message](https://github.com/google/site-kit-wp/wiki/Releases#changelog)” is added to the issue description, the issue is moved to the “Code Review” column and unassigned once development is completed. | `Engineer`
-| 10. | The issue is assigned (or may be self-assigned) while being code reviewed in the referred PR. The issue unassigned and moved to the “QA” column once the review is completed and the PR is approved, merged and deployed to the QA environment. The reviewer must ensure that the “Acceptance Criteria” match the implementation before moving the issue to QA. | `Lead Engineer`
-| 11. | The issue assigned (or may be self-assigned) while being QA'ed and moved to the “Approval” column once QA is passed or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. In either case, the issue is unassigned. | `QA Specialist`
-| 12. | The issue goes through a final review and moved to the “Done” once approved or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. | `Product Manager`
-| 13. | The issue is closed. | `Product Manager`
-
-#### Type: `Task`
-
-##### Execution
-
-| <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
-| :--- | :--- | :--- |
-| 1. | An issue requiring work is added to the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) project board (automatically added to Prioritization column). | `Product Manager` `Program Manager`
-| 2. | The issue is assigned a “Priority” and moved to the “Acceptance Criteria” column. | `Product Manager` `Program Manager`
-| 3. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Estimate" column. | `Product Manager` `Lead Engineer`
-| 6. | The issue assigned (or may be self-assigned) while being estimated using points. The issue is then moved to the "Ready for Execution" column and unassigned. | `Task specific`
-| 5. | Once selected for the next sprint, the issue is assigned a “[Release](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#managing-releases)”, a “[Milestone](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management-#managing-sprints) (Sprint)”  and moved to the “Execution”. | `Project Manager`
-| 6. | The issue is assigned (or may be self-assigned) while being worked on. The issue is unassigned and moved to the “Approval” column the work is done. | `Assignee`
-| 8. | The issue goes through a final review and moved to the “Done” once approved or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. | `Product Manager`
-| 9. | The issue is closed. | `Product Manager`
+| 4. | The issue assigned (or may be self-assigned) while the “Implementation Brief” is added to the issue description. The issue estimated using points and moved to the “Implementation Brief Review” column and unassigned. | `Engineer`
+| 5. | The issue assigned (or may be self-assigned) while the “Implementation Brief” is reviewed and the issue is moved to the “Ready for Execution” column upon approval. The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested. In either case, the issue is unassigned. | `Lead Engineer`
+| 6. | Once selected for the next sprint, the issue is assigned a “[Release](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#managing-releases)”, a “[Milestone](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management-#managing-sprints) (Sprint)”  and moved to the “Execution”. | `Project Manager`
+| 7. | The issue is assigned (or may be self-assigned) to an engineer. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Engineering#branching-strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue. **IMPORTANT:** do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged. | `Engineer`
+| 8. | The “[Changelog Message](https://github.com/google/site-kit-wp/wiki/Releases#changelog)” is added to the issue description, the issue is moved to the “Code Review” column and unassigned once development is completed. | `Engineer`
+| 9. | The issue is assigned (or may be self-assigned) while being code reviewed in the referred PR. The issue unassigned and moved to the “QA” column once the review is completed and the PR is approved, merged and deployed to the QA environment. The reviewer must ensure that the “Acceptance Criteria” match the implementation before moving the issue to QA. | `Lead Engineer`
+| 10. | The issue assigned (or may be self-assigned) while being QA'ed and moved to the “Approval” column once QA is passed or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. In either case, the issue is unassigned. | `QA Specialist`
+| 11. | The issue goes through a final review and moved to the “Done” once approved or moved back to the “To Do” column if changes are required, in which case the cycle from the “To Do” column onwards is repeated. | `Product Manager`
+| 12. | The issue is closed. | `Product Manager`
 
 #### Type: `Escalation`
 
