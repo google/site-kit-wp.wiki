@@ -41,10 +41,10 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 ## Estimates
 Estimates are done using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#Tooling) agile points.  As a reference, we've kickstarted point-to-time allocation below until we move to velocity-based sprint capacity:
 - 1: 0 - 1 hours
-- 2: 1 - 3 hours
-- 3: 4 - 7 hours
-- 8: 8 - 11 hours
-- 15: 12 - 19 hours
+- 3: 1 - 3 hours
+- 7: 4 - 7 hours
+- 11: 8 - 11 hours
+- 19: 12 - 19 hours
 - 30: 20+ hours
 
 
