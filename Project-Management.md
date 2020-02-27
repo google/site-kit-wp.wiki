@@ -54,6 +54,7 @@ The labels below are utilized to categorize issues:
 
 * Type: `{type}` = the issue type (ex. `Type: Bug`, `Type: Feature`, `Type: Support`,`Type: Escalation`)
 * P`{priority}` = the priority of the task (ex. `P1`, `P2`, `P3`)
+* Group:`{category}` = the category of an issue (ex. `Escalation`)
 
 ## Life of an issue
 
@@ -94,6 +95,6 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
 | :--- | :--- | :--- |
-| 1. | An issue requiring escalation is added to the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) project board (automatically added to "Escalation L1" column). | `Support Specialist`
+| 1. | An issue requiring escalation is added to the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) project board (automatically added to "Escalation L1" column) and the "Group: Escalation" label is added. | `Support Specialist`
 | 2. | The issue is is (self)assigned and tested to be reproduced. If not reproduce, the issue is unassigned and moved to the "Escalation L2" column.  | `QA Specialist`
 | 3. | The issue is is (self)assigned and tested to be reproduced. The issue is either moved to the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) board, the label is replaced with the appropriate type  or closed and removed from the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) board and the type label is removed. In either case, the issue is unassigned. | `Engineer`
