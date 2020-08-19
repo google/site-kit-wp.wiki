@@ -17,8 +17,8 @@
 
 *   Create a branch following the [branching strategy](#branching-strategy) guidelines.
 *   Write your code, adhering to the guidelines below:
-    *   Backward-compatible with WordPress 4.7 and PHP 5.4
-    *   Adhere to project code standards (WPCS, Eslint etc.)
+    *   Backward-compatible with WordPress 4.7 and PHP 5.6
+    *   Adhere to project code standards (WPCS, ESLint etc.)
     *   Apply DRY principal
     *   Add tests
     *   Easily understandable by other developers; readability is more important than cleverness or brevity
@@ -30,8 +30,6 @@
 The branching strategy follows the [GitFlow schema](https://datasift.github.io/gitflow/IntroducingGitFlow.html); make sure to familiarize yourself with it.
 
 All branches are created off the `develop` branch and named with `{type}`/`{issue_id}`-`{short_description}`
-
-
 
 *   `{type}` = issue Type label
 *   `{issue_id}` = issue ID
@@ -45,7 +43,7 @@ All submissions, including submissions by project members, require review. We us
 
 ## Changelog messages
 
-Changelog messages are written as part of the “[Life of an issue](https://github.com/google/site-kit-wp/wiki/Project-Management#life-of-an-issue)” cycle and should comply to [changelog messages guidelines](https://github.com/google/site-kit-wp/wiki/Releases#writing-changelog-messages).
+Changelog messages are written as part of the “[Life of an issue](https://github.com/google/site-kit-wp/wiki/Project-Management#life-of-an-issue)” cycle and should comply to [changelog message guidelines](https://github.com/google/site-kit-wp/wiki/Releases#writing-changelog-messages).
 
 
 ## License agreement
