@@ -3,31 +3,31 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
-| 1. | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>Readme.txt` header</li></ul> | `Engineer` |
-| 2. | Replace all instances of `n.e.x.t` and `n_e_x_t` in the codebase with the new version number in the applicable format. | `Engineer` |
-| 3. | Run `composer update && npm install` to update composer and npm lock files. | `Engineer` |
-| 4. | Commit and open a PR against the `develop` branch. | `Engineer` |
-| 5. | Merge `develop` into `master` branch. | `Engineer` |
+| 1. | Generate changelog via automation script | `Lead Engineer` |
+| 2. | Paste changelog into changelog section of `readme.txt` | `Lead Engineer` |
+| 3. | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>`readme.txt` header</li></ul> | `Lead Engineer` |
+| 4. | Replace all instances of `n.e.x.t` and `n_e_x_t` in the codebase with the new version number in the applicable format. | `Lead Engineer` |
+| 5. | Run `composer install && npm install` to update composer and npm lock files. | `Lead Engineer` |
+| 6. | Commit against the `develop` branch. | `Lead Engineer` |
+| 7. | Merge `develop` into `master` branch. | `Lead Engineer` |
 
-### Packaging a release
+### Packaging and testing a release
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
 | :--- | :--- | :--- |
-| 1. | Run the following commands: <ul><li>`git checkout master && git pull origin master`</li><li>`npm run build`</li><li>`npm run release-zip`</li></ul> | `Engineer` |
-| 2. | The command above will create a release package as a zip file inside the plugin folder. | `Engineer` |
+| 1. | Ensure that the ["Plugin Zip Files" GitHub action](https://github.com/google/site-kit-wp/actions?query=workflow%3A%22Plugin+Zip+Files%22) completed successfully for the latest `master` commit. | `Engineer` |
+| 2. | Download the [packaged ZIP](https://github.com/google/site-kit-wp/wiki/refs/heads/master/google-site-kit.zip). | `Engineer` |
 | 3. | Ensure that the zip file is not broken by extracting it and double checking for all the plugin files. | `Engineer` |
 | 4. | Smoke test the release on any live site, and run through plugin setup and a few common tasks in the UI to ensure functionality. | `Engineer` |
-
 
 ### Pushing a release
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
-| 1. | Generate changelog via automation script | `Lead Engineer` |
-| 2. | Tag release on Google GitHub repository and include the changelog in the description. | `Lead Engineer` |
-| 3. | Push release ZIP file to Site Kit updater REST endpoint. | `Lead Engineer` |
-| 4. | Move all open issues remaining in the release milestone to the next release milestone. | `Lead Engineer` |
-| 5. | Close the release milestone. | `Lead Engineer` |
+| 1. | Tag release on Google GitHub repository and include the changelog copied from `readme.txt` in the description. | `Lead Engineer` |
+| 2. | Push release ZIP file to Site Kit updater REST endpoint. | `Lead Engineer` |
+| 3. | Move all open issues remaining in the release milestone to the next release milestone. | `Lead Engineer` |
+| 4. | Close the release milestone. | `Lead Engineer` |
 
 ## Changelog
 
