@@ -25,9 +25,8 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
 | 1. | Tag release on Google GitHub repository and include the changelog copied from `readme.txt` in the description. | `Lead Engineer` |
-| 2. | Push release ZIP file to Site Kit updater REST endpoint. | `Lead Engineer` |
-| 3. | Move all open issues remaining in the release milestone to the next release milestone. | `Lead Engineer` |
-| 4. | Close the release milestone. | `Lead Engineer` |
+| 2. | Deploy release ZIP to wordpress.org SVN repository. | `Lead Engineer` |
+| 3. | Close the release on ZenHub. | `Lead Engineer` |
 
 ## Changelog
 
