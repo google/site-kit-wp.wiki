@@ -3,8 +3,8 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
-| 1. | Generate changelog via automation script | `Lead Engineer` |
-| 2. | Paste changelog into changelog section of `readme.txt` | `Lead Engineer` |
+| 1. | Generate changelog via automation script. | `Lead Engineer` |
+| 2. | Paste changelog into changelog section of `readme.txt`. | `Lead Engineer` |
 | 3. | Bump plugin version across plugin files: <ul><li>`google-site-kit.php` header as well as the `GOOGLESITEKIT_VERSION` constant</li><li>`readme.txt` header</li></ul> | `Lead Engineer` |
 | 4. | Replace all instances of `n.e.x.t` and `n_e_x_t` in the codebase with the new version number in the applicable format. | `Lead Engineer` |
 | 5. | Run `composer install && npm install` to update composer and npm lock files. | `Lead Engineer` |
