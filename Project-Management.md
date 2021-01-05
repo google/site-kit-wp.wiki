@@ -48,7 +48,8 @@ Estimates are done using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5B
 | 3 | 1 - 3 |
 | 7 | 4 - 7 |
 | 11 | 8 - 11 |
-| 19 | 12 - 19 |
+| 15 | 11 - 15
+| 19 | 16 - 19 |
 | 30 | 20+ |
 
 ## Labels
