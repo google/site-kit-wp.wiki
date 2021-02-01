@@ -17,11 +17,13 @@ Project Moderators have write access and work closely with projects leads. Activ
 
 * [@eclarke1](https://github.com/lilybonney) `Project Manager`
 * [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
+* [@abdullah1908](https://github.com/abdullah1908) `Technical Support Specialist`
 * [@ernee](https://github.com/ernee) `Support Specialist`
 * [@aaemnnosttv](https://github.com/aaemnnosttv) `Lead Engineer`
 * [@adamsilverstein](https://github.com/adamsilverstein) `Engineer`
 * [@tofumatt](https://github.com/tofumatt) `Engineer`
 * [@cole10up](https://github.com/tofumatt) `QA Specialist`
+* [@wpdarren](https://github.com/wpdarren) `QA Specialist`
 
 ### Guest contributors
 
