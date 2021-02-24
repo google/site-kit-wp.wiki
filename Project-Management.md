@@ -15,6 +15,7 @@ The [Execution](https://github.com/google/site-kit-wp/projects/2) board covers t
 * Implementation Brief Review
 * Execution
 * Code Review
+* Merge Review
 * QA
 * Approval
 
