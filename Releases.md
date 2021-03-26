@@ -9,14 +9,14 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 | 4. | Replace all instances of `n.e.x.t` and `n_e_x_t` in the codebase with the new version number in the applicable format. | `Lead Engineer` |
 | 5. | Run `composer install && npm install` to update composer and npm lock files. | `Lead Engineer` |
 | 6. | Commit against the `develop` branch. | `Lead Engineer` |
-| 7. | Merge `develop` into `master` branch. | `Lead Engineer` |
+| 7. | Merge `develop` into `main` branch. | `Lead Engineer` |
 
 ### Packaging and testing a release
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
 | :--- | :--- | :--- |
-| 1. | Ensure that the ["Plugin Zip Files" GitHub action](https://github.com/google/site-kit-wp/actions?query=workflow%3A%22Plugin+Zip+Files%22) completed successfully for the latest `master` commit. | `Engineer` |
-| 2. | Download the [packaged ZIP](https://github.com/google/site-kit-wp/wiki/refs/heads/master/google-site-kit.zip). | `Engineer` |
+| 1. | Ensure that the ["Plugin Zip Files" GitHub action](https://github.com/google/site-kit-wp/actions?query=workflow%3A%22Plugin+Zip+Files%22) completed successfully for the latest `main` commit. | `Engineer` |
+| 2. | Download the [packaged ZIP](https://github.com/google/site-kit-wp/wiki/refs/heads/main/google-site-kit.zip). | `Engineer` |
 | 3. | Ensure that the zip file is not broken by extracting it and double checking for all the plugin files. | `Engineer` |
 | 4. | Smoke test the release on any live site, and run through plugin setup and a few common tasks in the UI to ensure functionality. | `Engineer` |
 
