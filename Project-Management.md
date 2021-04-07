@@ -63,7 +63,7 @@ The labels below are utilized to categorize issues:
 * Type: `{type}` = the issue type (ex. `Type: Bug`, `Type: Enhancement`, `Type: Feature`, `Type: Infrastructure`, `Type: Support`, `Type: Task`)
 * P`{priority}` = the priority of the task (ex. `P1`, `P2`, `P3`)
 * Group:`{category}` = the category of an issue (ex. `Escalation`)
-* Module: `{module}` = the module a ticket relates to (ex. 'Module: AdSense', 'Module: Analytics', 'Module: Optimize', 'Module: PageSpeed', 'Module: Search Console', 'Module: Tag Manager')
+* Module: `{module}` = the module a ticket relates to (ex. `Module: AdSense`, `Module: Analytics`, `Module: Optimize`, `Module: PageSpeed`, `Module: Search Console`, `Module: Tag Manager`)
 
 ## Life of an issue
 
