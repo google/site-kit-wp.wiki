@@ -79,7 +79,7 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 
 ### Issue cycle by type
 
-#### Type: `Bug`, `Enhancement`, `Feature`
+#### Type: `Bug`, `Enhancement`, `Feature`, `Infrastrucutre`
 
 ##### Execution
 
