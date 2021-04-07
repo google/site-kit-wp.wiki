@@ -9,10 +9,13 @@ We use ZenHub to manage Site Kit project which is publicly available to everyone
 
 The [Execution](https://github.com/google/site-kit-wp/projects/2) board covers the pipeline the issues go through during the definition and execution phases. This board contains the following columns:
 
-* Prioritization
+* Triage
+* Stalled
+* Backlog
 * Acceptance Criteria
 * Implementation Brief
 * Implementation Brief Review
+* Execution Backlog
 * Execution
 * Code Review
 * Merge Review
