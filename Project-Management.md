@@ -65,6 +65,10 @@ The labels below are utilized to categorize issues:
 * Group:`{category}` = the category of an issue (ex. `Escalation`)
 * Module: `{module}` = the module a ticket relates to (ex. `Module: AdSense`, `Module: Analytics`, `Module: Optimize`, `Module: PageSpeed`, `Module: Search Console`, `Module: Tag Manager`)
 
+## Epics
+
+Epics are used to categorize groups of issues that are related to a common goal/body of work.
+
 ## Life of an issue
 
 |IMPORTANT: We use GitHub issues to track all task, therefore PRs should **only** be associated with an issue, **not** assigned a label, project, and/or milestone.|
@@ -79,7 +83,7 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 
 ### Issue cycle by type
 
-#### Type: `Bug`, `Enhancement`, `Feature`, `Infrastrucutre`
+#### Type: `Bug`, `Enhancement`, `Feature`, `Infrastructure`, `Support`, `Task`
 
 ##### Execution
 
