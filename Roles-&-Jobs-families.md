@@ -30,7 +30,6 @@ Project Moderators have write access and work closely with projects leads. Activ
 * [@asvinb](https://github.com/asvinb) `Engineer`
 * [@ivankruchkoff](https://github.com/ivankruchkoff) `Engineer`
 * [@johnPhillips](https://github.com/johnPhillips) `Engineer`
-* [@Hazlitte](https://github.com/Hazlitte) `Engineer`
 * [@danielgent](https://github.com/danielgent) `Engineer`
 * [@cole10up](https://github.com/tofumatt) `QA Specialist`
 * [@wpdarren](https://github.com/wpdarren) `QA Specialist`
