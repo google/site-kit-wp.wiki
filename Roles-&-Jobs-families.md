@@ -29,8 +29,8 @@ Project Moderators have write access and work closely with projects leads. Activ
 * [@fhollis](https://github.com/fhollis) `Project Manager`
 * [@asvinb](https://github.com/asvinb) `Engineer`
 * [@ivankruchkoff](https://github.com/ivankruchkoff) `Engineer`
+* [@kuasha420](https://github.com/kuasha420) `Engineer`
 * [@ChrisAntaki](https://github.com/ChrisAntaki) `Engineer`
-* [@cole10up](https://github.com/cole10up) `QA Specialist`
 * [@wpdarren](https://github.com/wpdarren) `QA Specialist`
 * [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
 * [@bethanylang](https://github.com/bethanylang) `Support Specialist`
