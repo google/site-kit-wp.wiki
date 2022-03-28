@@ -24,9 +24,11 @@ Releases are managed using [ZenHub](https://github.com/google/site-kit-wp/wiki/%
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role |
 | :--- | :--- | :--- |
-| 1. | Tag release on Google GitHub repository and include the changelog copied from `readme.txt` in the description. | `Lead Engineer` |
-| 2. | Deploy release ZIP to wordpress.org SVN repository: <ul><li>`svn ci -m "updated to version v.e.r.s.i.o.n"`</li><li>`svn copy https://plugins.svn.wordpress.org/google-site-kit/trunk https://plugins.svn.wordpress.org/google-site-kit/tags/v.e.r.s.i.o.n -m "tagged version v.e.r.s.i.o.n"`</li></ul> | `Lead Engineer` |
-| 3. | Close the release on ZenHub. | `Lead Engineer` |
+| 1. | Prepare release in wordpress.org SVN repository: <ul><li>Change the "Stable tag" in `trunk/readme.txt` to the previous version to not update it right away</li><li>Run `svn ci -m "updated to version v.e.r.s.i.o.n (without stable tag)"`</li><li>Run `svn copy https://plugins.svn.wordpress.org/google-site-kit/trunk https://plugins.svn.wordpress.org/google-site-kit/tags/v.e.r.s.i.o.n -m "tagged version v.e.r.s.i.o.n (without stable tag)"`</li><li>Run `svn up` to get the new tag directory</li><li>Update the "Stable tag" in `/tags/v.e.r.s.i.o.n/readme.txt` to that (new) version's stable tag</li><li>Run `svn ci -m "updated tags/v.e.r.s.i.o.n stable tag"`</li></ul> | `Lead Engineer` |
+| 2. | At this point the tag is published, but it will not provided as an available update yet. Wait until [wordpress.org language packs](https://translate.wordpress.org/projects/wp-plugins/google-site-kit/language-packs/) for the **new** tag have been generated. This may take up to a few hours. | `Lead Engineer` |
+| 3. | Publish release in GitHub repository and include the changelog copied from `readme.txt` in the description. | `Lead Engineer` |
+| 4. | Publish release in wordpress.org SVN repository: <ul><li>Change the "Stable tag" in `trunk/readme.txt` to the new version</li><li>Run `svn ci -m "updated stable tag to version v.e.r.s.i.o.n"`</li></ul> | `Lead Engineer` |
+| 5. | Close the release on ZenHub. | `Lead Engineer` |
 
 ## Changelog
 
