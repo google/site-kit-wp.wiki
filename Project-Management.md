@@ -26,9 +26,10 @@ The [Execution](https://github.com/google/site-kit-wp/projects/2) board covers t
 
 The [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) boards covers the pipeline which issues go through when potential bugs need to be reproduced. The board contains the following columns:
 
+* Triage
 * Escalation L0
 * Escalation L1
-* Escalation L2
+* Remediation
 
 ## Managing (sub)status
 We use the assignment field to flag the "To do", "In Progress" status and move an issue to the next column when it is “Done”. Here is a typical example of the flow:
@@ -60,10 +61,10 @@ Estimates are done using [ZenHub](https://github.com/google/site-kit-wp/wiki/%5B
 
 The labels below are utilized to categorize issues:
 
-* Type: `{type}` = the issue type (ex. `Type: Bug`, `Type: Enhancement`, `Type: Feature`, `Type: Infrastructure`, `Type: Support`, `Type: Task`)
-* P`{priority}` = the priority of the task (ex. `P1`, `P2`, `P3`)
-* Group:`{category}` = the category of an issue (ex. `Escalation`)
-* Module: `{module}` = the module a ticket relates to (ex. `Module: AdSense`, `Module: Analytics`, `Module: Optimize`, `Module: PageSpeed`, `Module: Search Console`, `Module: Tag Manager`)
+* `Type: {type}` the issue `type` (eg. `Bug`, `Enhancement`, `Feature`, `Infrastructure`, `Support`, `Task`)
+* `P{priority}` the `priority` of the task (eg. `0`, `1`, `2`) – zero being the highest
+* `Group: {category}` the `category` of an issue (eg. `Escalation`)
+* `Module: {module}` the `module` a ticket relates to (eg. `AdSense`, `Analytics`)
 
 ## Epics
 
@@ -89,18 +90,18 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
 | :--- | :--- | :--- |
-| 1. | An issue requiring work is added to the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) project board (automatically added to Triage column). | `Product Manager` `Program Manager`
-| 2. | The issue is then Triaged and assigned a "Priority". As part of the Triage process, issues are moved to "Backlog" if it is to be actioned within the current quarter, or moved to "Stalled" if it is not realistic to work on within 6 months from now. | `Product Manager` `Program Manager` `Lead Engineer`
-| 3. | From the "Backlog" column, issues which are eligible to worked on next are moved to the "Acceptance Criteria" column | `Product Manager` `Program Manager` `Lead Engineer`
-| 4. | “Acceptance Criteria” are added to the issue description, and the issue is moved to the “Implementation Brief” column. | `Product Manager` `Lead Engineer`
-| 5. | The issue is (self)assigned while the “Implementation Brief” is added to the issue description. The issue estimated using points and moved to the “Implementation Brief Review” column and unassigned. | `Engineer`
-| 6. | The issue is (self)assigned while the “Implementation Brief” is reviewed and the issue is moved to the “Execution Backlog” column upon approval. The issue is moved back to the “Implementation Brief” column if changes in the “Implementation Brief” description are requested. In either case, the issue is unassigned. | `Lead Engineer`
-| 7. | Once selected for the next sprint, the issue is assigned a “[Release](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management#managing-releases)” and a “[Milestone](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management-#managing-sprints) (Sprint)”. | `Project Manager`
-| 8. | Once work commences on an issue, it is moved to the "Execution" column and is (self)assigned to an engineer. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Engineering#branching-strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue. The "QA Brief" section of the associated issue's description is populated and the issue is moved to the “Code Review” column and unassigned once development is completed.<br>**IMPORTANT:** do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged. | `Engineer`
-| 9. | The issue is (self)assigned while being code reviewed in the referred PR. The reviewer must ensure that the “Acceptance Criteria” matches the implementation and an appropriate "QA Brief" is provided before moving the issue to QA. The [Changelog Message](https://github.com/google/site-kit-wp/wiki/Releases#changelog) is added to the issue's description. The issue is unassigned and moved to the “Merge Review” column once the review is completed and the PR is approved and merged. | `Lead Engineer` `Engineer (Code Reviewer)`
-| 10. | The issue is (self)assigned while being merge reviewed in the referred PR. The issue is unassigned and moved to the “QA” column once the review is completed and the PR is approved and merged. | `Lead Engineer`
-| 11. | The issue is (self)assigned while being QA'ed and moved to the “Approval” column once QA is passed or moved back to the “To Do” column if changes are required, in which case the cycle from the “Execution” column onwards is repeated. In either case, the issue is unassigned. | `QA Specialist`
-| 12. | The issue goes through a final review and closed once approved or moved back to the “Execution” column if changes are required, in which case the cycle from the “Execution” column onwards is repeated. | `Product Manager`
+| 1. | An issue requiring work is added to the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) project board (automatically added to `Triage` column). | `Product Manager`<br>`Program Manager`
+| 2. | The issue is then triaged and assigned a "Priority". As part of the triage process, issues are moved to `Backlog` if it is to be actioned within the current quarter, or moved to `Stalled` if it is not realistic to work on within 6 months from now. | `Product Manager`<br>`Program Manager`<br>`Lead Engineer`
+| 3. | From the `Backlog` column, issues which are eligible to worked on next are moved to the `Acceptance Criteria` column | `Product Manager`<br>`Program Manager`<br>`Lead Engineer`
+| 4. | “Acceptance Criteria” are added to the issue's description, and the issue is moved to the `Implementation Brief` column. | `Product Manager`<br>`Lead Engineer`
+| 5. | The issue is (self-)assigned while the “Implementation Brief” is added to the issue's description. The issue is assigned an estimate and moved to the `Implementation Brief Review` column and unassigned. | `Engineer`
+| 6. | The issue is (self-)assigned while the “Implementation Brief” is reviewed and the issue is moved to the `Execution Backlog` column upon approval. The issue is moved back to the `Implementation Brief` column if changes to the “Implementation Brief” are requested. In either case, the issue is unassigned. | `Lead Engineer`
+| 7. | Once selected for the next sprint, the issue is assigned to the appropriate [Sprint](https://github.com/google/site-kit-wp/wiki/%5BWIP%5D-Project-Management-#managing-sprints)”. | `Project Manager`
+| 8. | Once work commences on an issue, it is moved to the `Execution` column and is (self-)assigned by an engineer. A PR is created, following the [Branching Strategy](https://github.com/google/site-kit-wp/wiki/Engineering#branching-strategy). The PR must contain details for each section predefined in the PR template, with a reference to the associated issue. The "QA Brief" section of the associated issue's description is populated and the issue is moved to the “Code Review” column and unassigned once development is completed.<br>**IMPORTANT:** _Do not add [GitHub keywords](https://help.github.com/en/articles/closing-issues-using-keywords) which would automatically close an issue once the PR is merged._ | `Engineer`
+| 9. | The issue is (self-)assigned while being code reviewed in the referred PR. The reviewer must ensure that the “Acceptance Criteria” are satisfied by the implementation and an appropriate "QA Brief" is provided before moving the issue forward.<br>Reviewers without merge-review capability should move the issue forward to the `Merge Review` column and the issue is unassigned.<br>Reviewers with merge-review capability may merge the PR and move the issue to the `QA` column. | `Lead Engineer`<br>`Engineer`
+| 10. | An issue in the `Merge Review` column is (self-)assigned while being merge-reviewed in the referred PR. The issue is unassigned and moved to the `QA` column once the review is completed and the PR is approved and merged. | `Lead Engineer`
+| 11. | The issue is (self-)assigned while being QA'ed and moved to the `Approval` column once QA is passed and unassigned.<br>If changes are required, the issue is reassigned to the engineer who authored the last PR and moved back to the `Execution` column where the cycle is repeated from this column onwards. | `QA Specialist`
+| 12. | The issue goes through a final review and closed once approved or moved back to the `Execution` column where the cycle is repeated from this column onwards. | `Product Manager` 
 | 13. | The issue is closed. | `Product Manager`
 
 #### Type: `Escalation`
@@ -109,9 +110,8 @@ The [GitHub issues](https://github.com/google/site-kit-wp/issues) view serves as
 
 | <br> Step | <br> Task | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> Role  |
 | :--- | :--- | :--- |
-| 1. | An issue requiring escalation is assigned to the "Escalation L0" column in the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) project board and the [Group: Escalation](https://github.com/google/site-kit-wp/labels/Group%3A%20Escalation) label should be added. | `Support Specialist`
-| 2. | The issue is (self)assigned and tested to be reproduced. If not reproduced, the issue is unassigned and moved to the "Escalation L1" column. | `Support Specialist`
-| 3. | The issue is (self)assigned and tested to be reproduced. If not reproduced, the issue is unassigned and moved to the "Escalation L2" column. | `QA Specialist`
-| 4. | The issue is (self)assigned and tested to be reproduced. If not reproduced, the issue is assigned to a `Lead Engineer` for a final decision. | `Engineer`
+| 1. | An issue requiring escalation is added to the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) project board by adding the [`Group: Escalation`](https://github.com/google/site-kit-wp/labels/Group%3A%20Escalation) label. | `Support Specialist`
+| 2. | The issue is (self-)assigned, moved to the `Escalation L0` column (if previously in `Triage`), and then tested to be reproduced.<br>As a general rule, no more than 1 hour should be spent before escalating.<br>If not reproduced, the issue is unassigned and moved to the `Escalation L1` column. | `Support Specialist`
+| 3. | The issue is (self-)assigned and tested to be reproduced.<br>As a general rule, no more than 1 hour should be spent before escalating.<br> If not reproduced, the issue is assigned to a `Lead Engineer` for a final decision. | `Engineer`
 
-If at any time the issue is able to be consistently reproduced, the issue is then moved to the "Prioritization" column of the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) board and removed from the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) board. Since issues cannot be removed from boards, they should be assigned to the "Triage" column to indicate no presence in the board.
+If at any time the issue is able to be consistently reproduced, a summary of the findings should be posted to the issue as a comment and the issue is then moved to the `Remediation` column of the [Escalation](https://github.com/google/site-kit-wp#workspaces/escalation-5e18663c8dced9291e0edff3/board?repos=191387173) board. The same issue should then be further defined according to the workflows of the [Execution](https://github.com/google/site-kit-wp#workspaces/execution-5e185a810bd7fc358af69885/board?repos=191387173) board. The team member facilitating the escalation should then notifiy the engineering team of the new issue which is ready for further action.
