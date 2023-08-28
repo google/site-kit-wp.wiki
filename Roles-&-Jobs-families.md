@@ -20,23 +20,22 @@ The project is led by a core leadership which consists of:
 * [@aaemnnosttv](https://github.com/aaemnnosttv) `Lead Engineer`
 * [@tofumatt](https://github.com/tofumatt) `Lead Engineer`
 * [@eugene-manuilov](https://github.com/eugene-manuilov) `Lead Engineer`
+* [@techanvil](https://github.com/techanvil) `Lead Engineer`
 * [@eclarke1](https://github.com/eclarke1) `Lead Project Manager`
-* [@bethanylang](https://github.com/bethanylang) `Community Support Lead`
+* [@bethanylang](https://github.com/bethanylang) `Project Manager` `Community Support Lead`
+* [@sigal-teller](https://github.com/sigal-teller ) `UX`
 
 ### Moderators
 
 Project Moderators have write access and work closely with projects leads. Active moderators consist of:
 
-* [@fhollis](https://github.com/fhollis) `Project Manager`
-* [@asvinb](https://github.com/asvinb) `Engineer`
 * [@kuasha420](https://github.com/kuasha420) `Engineer`
-* [@techanvil](https://github.com/techanvil) `Engineer`
 * [@jimmymadon](https://github.com/jimmymadon) `Engineer`
 * [@hussain-t](https://github.com/hussain-t) `Engineer`
 * [@nfmohit](https://github.com/nfmohit) `Engineer`
-* [@makiost](https://github.com/makiost) `Engineer`
-* [@sashadoes](https://github.com/sashadoes) `Engineer`
-* [@wpdarren](https://github.com/wpdarren) `QA Specialist`
+* [@10upsimon](https://github.com/10upsimon) `Engineer`
+* [@zutigrm](https://github.com/zutigrm) `Engineer`
+* [@wpdarren](https://github.com/wpdarren) `Lead QA Specialist`
 * [@mohitwp](https://github.com/mohitwp) `QA Specialist`
 * [@jamesozzie](https://github.com/jamesozzie) `Support Specialist`
 * [@adamdunnage](https://github.com/adamdunnage) `Support Specialist`
